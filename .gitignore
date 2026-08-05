@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Credenciais — NUNCA commitar
+.env
+.env.local
+
+# Saida da aplicacao
+logs/
+*.log
+
+# Relatorios gerados (mantem a pasta, ignora o conteudo)
+reports/*
+!reports/.gitkeep
+
+# Dumps de backup (mas o script de exemplo entra)
+*.sql
+*.sql.gz
+!exemplo/*.sql
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/

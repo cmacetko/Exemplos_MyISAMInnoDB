@@ -1,0 +1,23 @@
+{
+  "name": "exemplos-myisam-innodb",
+  "version": "1.0.0",
+  "description": "Converte tabelas MyISAM para InnoDB em massa, em todas as databases do servidor MySQL",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "simular": "node src/index.js --simular",
+    "report": "node src/report.js"
+  },
+  "keywords": [
+    "mysql",
+    "myisam",
+    "innodb",
+    "migracao"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.11.3",
+    "winston": "^3.17.0"
+  }
+}
